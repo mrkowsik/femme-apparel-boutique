@@ -4,6 +4,7 @@ import { Search, ShoppingBag, User, Heart, Menu, X, ChevronDown } from 'lucide-r
 import { CATEGORIES } from '../data/catalog.js';
 import { useCart } from '../context/CartContext.jsx';
 import { HeaderSearch } from './HeaderSearch.jsx';
+import { MobileMenu } from './MobileMenu.jsx';
 
 export function Header() {
   const { summary, setBagOpen, savedIds, setSavedOpen } = useCart();
@@ -190,45 +191,14 @@ export function Header() {
 
       <HeaderSearch open={searchOpen} onClose={() => setSearchOpen(false)} />
 
-      {menuOpen && (
-        <nav className="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation">
-          <div className="container mobile-nav__list">
-            <Link className="mobile-nav__link" to="/" onClick={() => setMenuOpen(false)}>
-              Home
-            </Link>
-            <Link className="mobile-nav__link" to="/shop" onClick={() => setMenuOpen(false)}>
-              Shop All 70 Looks
-            </Link>
-            <Link className="mobile-nav__link" to="/collections/evening-gowns" onClick={() => setMenuOpen(false)}>
-              Evening Gowns
-            </Link>
-            <Link className="mobile-nav__link" to="/collections/matching-sets" onClick={() => setMenuOpen(false)}>
-              Matching Sets
-            </Link>
-            <Link className="mobile-nav__link" to="/collections/holiday-edit" onClick={() => setMenuOpen(false)}>
-              Holiday Edit
-            </Link>
-            <Link className="mobile-nav__link" to="/sale" onClick={() => setMenuOpen(false)}>
-              Cash &amp; Carry Deals
-            </Link>
-            <Link className="mobile-nav__link" to="/about" onClick={() => setMenuOpen(false)}>
-              Our 14-Year Story
-            </Link>
-            <Link className="mobile-nav__link" to="/size-guide" onClick={() => setMenuOpen(false)}>
-              Regular &amp; Plus Size Guide
-            </Link>
-            <Link className="mobile-nav__link" to="/faq" onClick={() => setMenuOpen(false)}>
-              Boutique FAQ
-            </Link>
-            <Link className="mobile-nav__link" to="/cart" onClick={() => setMenuOpen(false)}>
-              View Shopping Bag ({summary.totalCount})
-            </Link>
-            <Link className="mobile-nav__link" to="/contact" onClick={() => setMenuOpen(false)}>
-              Visit &amp; Contact
-            </Link>
-          </div>
-        </nav>
-      )}
+      <MobileMenu
+        open={menuOpen}
+        onClose={() => setMenuOpen(false)}
+        bagCount={summary.totalCount}
+        savedCount={savedIds.length}
+        onOpenBag={() => setBagOpen(true)}
+        onOpenSaved={() => setSavedOpen(true)}
+      />
       </header>
     </>
   );
