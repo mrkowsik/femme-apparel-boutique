@@ -72,13 +72,29 @@ export function Header() {
               aria-expanded={menuOpen}
               aria-controls="mobile-navigation"
               aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-              onClick={() => setMenuOpen((prev) => !prev)}
+              onClick={() => {
+                setSearchOpen(false);
+                setMenuOpen((prev) => !prev);
+              }}
             >
               {menuOpen ? (
                 <X size={20} strokeWidth={1.75} aria-hidden="true" />
               ) : (
                 <Menu size={20} strokeWidth={1.75} aria-hidden="true" />
               )}
+            </button>
+
+            <button
+              className="header-icon-btn mobile-search-toggle"
+              type="button"
+              aria-expanded={searchOpen}
+              aria-label="Search boutique catalog"
+              onClick={() => {
+                setMenuOpen(false);
+                setSearchOpen((prev) => !prev);
+              }}
+            >
+              <Search size={19} strokeWidth={1.65} aria-hidden="true" />
             </button>
 
             <nav className="primary-nav" aria-label="Primary navigation">
@@ -149,11 +165,14 @@ export function Header() {
 
           <div className="header-actions">
             <button
-              className="header-icon-btn"
+              className="header-icon-btn header-search-desktop"
               type="button"
               aria-expanded={searchOpen}
               aria-label="Search boutique catalog"
-              onClick={() => setSearchOpen((prev) => !prev)}
+              onClick={() => {
+                setMenuOpen(false);
+                setSearchOpen((prev) => !prev);
+              }}
             >
               <Search size={19} strokeWidth={1.65} aria-hidden="true" />
             </button>

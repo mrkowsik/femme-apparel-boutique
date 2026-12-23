@@ -311,7 +311,8 @@
   font-variant-numeric: tabular-nums;
 }
 
-.menu-toggle {
+.menu-toggle,
+.mobile-search-toggle {
   display: none;
 }
 
@@ -3696,8 +3697,18 @@
     display: none;
   }
 
-  .menu-toggle {
+  .menu-toggle,
+  .mobile-search-toggle {
     display: inline-flex;
+  }
+
+  .header-search-desktop,
+  .header-icon-btn--hide-xs {
+    display: none;
+  }
+
+  .header-left {
+    gap: var(--space-2xs);
   }
 
   .category-tabs {
