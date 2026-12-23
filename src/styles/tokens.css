@@ -1,0 +1,97 @@
+:root {
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 20px;
+  --space-xl: 28px;
+  --space-2xl: 40px;
+  --space-3xl: 56px;
+  --space-4xl: 80px;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-md: 0.90625rem;
+  --text-lg: 1rem;
+  --text-xl: 1.125rem;
+  --text-2xl: 1.3125rem;
+  --text-3xl: 1.5625rem;
+  --text-display-s: clamp(1.35rem, 1.2vw + 0.65rem, 1.75rem);
+  --text-display: clamp(1.75rem, 1.8vw + 0.6rem, 2.375rem);
+  --text-section: clamp(1.3rem, 1.1vw + 0.65rem, 1.625rem);
+  --text-title: clamp(0.9375rem, 0.25vw + 0.82rem, 1rem);
+  --text-lead: clamp(0.9rem, 0.2vw + 0.82rem, 0.96875rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  /* Brand Palette from Client Spec (#F8F4EF, #FFFFFF, #D6C7DD, #836798, #C78E89, #1C1A1E) */
+  --color-paper: oklch(96.9% 0.008 73.7);        /* Warm Ivory #F8F4EF */
+  --color-paper-2: oklch(99.7% 0.003 310.0);     /* Pure Canvas near #FFFFFF */
+  --color-paper-3: oklch(93.8% 0.014 74.0);      /* Soft Warm Stone */
+  --color-lilac: oklch(84.9% 0.034 315.2);       /* Soft Lilac #D6C7DD */
+  --color-lilac-soft: oklch(92.5% 0.018 313.0);  /* Subtle Lilac hover tint */
+  --color-blush: oklch(75.5% 0.056 24.6);        /* Warm Blush Rose (high-contrast surface) */
+  --color-blush-ink: oklch(16.5% 0.008 308.0);   /* Deep Charcoal Ebony on Blush Rose (>6.5:1 AA) */
+
+  --color-ink: oklch(22.2% 0.008 308.0);         /* Charcoal Ebony #1C1A1E */
+  --color-ink-2: oklch(34.0% 0.015 309.5);       /* Deep Plum-Charcoal */
+  --color-muted: oklch(46.1% 0.023 309.5);       /* Muted Charcoal (#5C5562, 6.4:1 on Ivory) */
+  --color-rule: oklch(88.9% 0.018 73.1);         /* Hairline Warm Ivory border */
+  --color-rule-strong: oklch(77.0% 0.024 310.0); /* Subtle control border */
+  --color-footer: oklch(22.2% 0.008 308.0);      /* Charcoal Ebony footer */
+  --color-footer-ink: oklch(96.9% 0.008 73.7);   /* Warm Ivory ink on Charcoal footer */
+  --color-footer-muted: oklch(79.0% 0.018 310.0);/* High-contrast muted ink on Charcoal footer */
+
+  --color-accent: oklch(56.0% 0.081 310.0);      /* Femme Purple #836798 */
+  --color-accent-hover: oklch(48.6% 0.080 310.0);/* Deepened Femme Purple hover */
+  --color-accent-text: oklch(45.5% 0.092 310.0); /* High-contrast Femme Purple for text on light grounds (>6:1 AA) */
+  --color-accent-ink: oklch(99.7% 0.003 310.0);  /* White ink on Femme Purple (4.82:1 AA) */
+  --color-focus: oklch(52.0% 0.180 310.0);       /* Accessible Purple focus ring */
+
+  --color-error: oklch(49.0% 0.180 27.0);
+  --color-success: oklch(47.0% 0.120 150.0);
+
+  --swatch-espresso: oklch(34.5% 0.048 42.0);
+  --swatch-gold: oklch(74.0% 0.118 82.0);
+  --swatch-ivory: oklch(93.0% 0.015 80.0);
+  --swatch-denim: oklch(40.0% 0.085 256.0);
+
+  --hero-sky-deep: oklch(38.0% 0.072 242.0);
+  --hero-sky-mid: oklch(49.5% 0.070 241.0);
+  --hero-sky-light: oklch(60.5% 0.064 239.0);
+  --hero-stone: oklch(88.0% 0.014 78.0);
+  --hero-white: oklch(99.5% 0.002 240.0);
+
+  --font-display: "Libre Bodoni", Georgia, ui-serif, serif;
+  --font-body: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-display);
+
+  --container: 1280px;
+  --gutter: 40px;
+  --gap-columns: 20px;
+  --section-gap-s: 44px;
+  --section-gap: 48px;
+  --section-gap-l: 56px;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  --radius-card: 6px;
+  --radius-control: 4px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --shadow-card: 0 2px 10px oklch(22.2% 0.008 308.0 / 0.05);
+  --tracking-display: -0.025em;
+}
