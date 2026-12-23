@@ -29,14 +29,19 @@ export function Header() {
     setCollectionsOpen(false);
   }, [pathname, search]);
 
-  const isOverlay = pathname === '/' && !scrolled && !searchOpen && !menuOpen;
+  const isHome = pathname === '/';
+  const isOverlay = isHome && !scrolled && !searchOpen && !menuOpen;
+
+  const headerClass = [
+    'site-header',
+    isHome ? 'site-header--home' : '',
+    isOverlay ? 'site-header--overlay' : '',
+  ]
+    .filter(Boolean)
+    .join(' ');
 
   return (
-    <header
-      className={isOverlay ? 'site-header site-header--overlay' : 'site-header'}
-      id="top"
-      onMouseLeave={() => setCollectionsOpen(false)}
-    >
+    <>
       <div className="announcement-bar" role="region" aria-label="Boutique announcement">
         <div className="container announcement-bar__inner">
           <span>Salt Mills Plaza #32, Grace Bay</span>
@@ -50,6 +55,12 @@ export function Header() {
           </Link>
         </div>
       </div>
+
+      <header
+        className={headerClass}
+        id="top"
+        onMouseLeave={() => setCollectionsOpen(false)}
+      >
 
       <div className="site-header__bar">
         <div className="container site-header__inner">
@@ -206,6 +217,9 @@ export function Header() {
             <Link className="mobile-nav__link" to="/size-guide" onClick={() => setMenuOpen(false)}>
               Regular &amp; Plus Size Guide
             </Link>
+            <Link className="mobile-nav__link" to="/faq" onClick={() => setMenuOpen(false)}>
+              Boutique FAQ
+            </Link>
             <Link className="mobile-nav__link" to="/cart" onClick={() => setMenuOpen(false)}>
               View Shopping Bag ({summary.totalCount})
             </Link>
@@ -215,6 +229,7 @@ export function Header() {
           </div>
         </nav>
       )}
-    </header>
+      </header>
+    </>
   );
 }

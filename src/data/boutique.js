@@ -218,15 +218,15 @@ export const FABRIC_CAPSULES = [
 
 export const SIZE_CHART = {
   regular: [
-    { size: 'S (4 to 6)', bust: '34 to 35 in', waist: '26 to 27 in', hips: '36 to 37 in' },
-    { size: 'M (8 to 10)', bust: '36 to 37 in', waist: '28 to 29 in', hips: '38 to 39 in' },
-    { size: 'L (12)', bust: '38 to 40 in', waist: '30 to 32 in', hips: '40 to 42 in' },
-    { size: 'XL (14)', bust: '41 to 43 in', waist: '33 to 35 in', hips: '43 to 45 in' },
+    { size: 'S (4–6)', bust: '34–35', waist: '26–27', hips: '36–37' },
+    { size: 'M (8–10)', bust: '36–37', waist: '28–29', hips: '38–39' },
+    { size: 'L (12)', bust: '38–40', waist: '30–32', hips: '40–42' },
+    { size: 'XL (14)', bust: '41–43', waist: '33–35', hips: '43–45' },
   ],
   plus: [
-    { size: '1X (14W to 16W)', bust: '44 to 46 in', waist: '36 to 39 in', hips: '46 to 48 in' },
-    { size: '2X (18W to 20W)', bust: '47 to 50 in', waist: '40 to 43 in', hips: '49 to 52 in' },
-    { size: '3X (22W to 24W)', bust: '51 to 54 in', waist: '44 to 48 in', hips: '53 to 56 in' },
+    { size: '1X (14W–16W)', bust: '44–46', waist: '36–39', hips: '46–48' },
+    { size: '2X (18W–20W)', bust: '47–50', waist: '40–43', hips: '49–52' },
+    { size: '3X (22W–24W)', bust: '51–54', waist: '44–48', hips: '53–56' },
   ],
 };
 

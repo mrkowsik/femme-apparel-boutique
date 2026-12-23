@@ -30,9 +30,9 @@ export function SizeGuidePage() {
               <thead>
                 <tr>
                   <th scope="col">Size</th>
-                  <th scope="col">Bust</th>
-                  <th scope="col">Waist</th>
-                  <th scope="col">Hips</th>
+                  <th scope="col">Bust (in)</th>
+                  <th scope="col">Waist (in)</th>
+                  <th scope="col">Hips (in)</th>
                 </tr>
               </thead>
               <tbody>
@@ -54,9 +54,9 @@ export function SizeGuidePage() {
               <thead>
                 <tr>
                   <th scope="col">Size</th>
-                  <th scope="col">Bust</th>
-                  <th scope="col">Waist</th>
-                  <th scope="col">Hips</th>
+                  <th scope="col">Bust (in)</th>
+                  <th scope="col">Waist (in)</th>
+                  <th scope="col">Hips (in)</th>
                 </tr>
               </thead>
               <tbody>
